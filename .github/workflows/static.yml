@@ -22,7 +22,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Build and verify ARMA LAB
         run: |
-          echo "2148b78ae40a7aea8a81a1d7a54da6cb9ca9350f0f3429aa406dd430489007e3  ARMA_LAB.zip" | sha256sum -c -
+          echo "443028e792c3968fdaaeaae2611492e904a8069cdd2156628cbf3d192ecbe916  ARMA_LAB.zip" | sha256sum -c -
           unzip -q ARMA_LAB.zip lab/\* tools/build_lab.py
           python3 tools/build_lab.py
       - uses: actions/upload-pages-artifact@v4
